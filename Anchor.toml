@@ -1,0 +1,9 @@
+[programs.devnet]
+authevo_identity = "ATzKkWwdsfAMZQcortY1hQrqC13qaWBuyYZGvjaWXT2v"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
